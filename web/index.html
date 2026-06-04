@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, sans-serif;
+      background: #f5f5f3;
+      display: flex;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .menu-wrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .menu-wrapper h1 {
+      font-size: 22px;
+      font-weight: 500;
+      color: #1a1a18;
+    }
+
+    .menu-wrapper p.subtitle {
+      font-size: 13px;
+      color: #888780;
+      text-align: center;
+      margin-top: 4px;
+    }
+
+    nav {
+      display: flex;
+      gap: 8px;
+      background: #ebebea;
+      border: 0.5px solid rgba(0,0,0,0.1);
+      border-radius: 12px;
+      padding: 6px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    nav a {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 18px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      color: #5f5e5a;
+      text-decoration: none;
+      border: 0.5px solid transparent;
+      transition: background 0.15s, color 0.15s, border-color 0.15s;
+    }
+
+    nav a:hover {
+      background: #fff;
+      color: #1a1a18;
+      border-color: rgba(0,0,0,0.2);
+    }
+
+    nav a.active {
+      background: #fff;
+      color: #1a1a18;
+      border-color: rgba(0,0,0,0.3);
+    }
+
+    nav a i { font-size: 16px; }
+
+    .nav-divider {
+      width: 0.5px;
+      background: rgba(0,0,0,0.1);
+      margin: 6px 2px;
+      align-self: stretch;
+    }
+  </style>
+</head>
+<body>
+  <div class="menu-wrapper">
+    <div style="text-align:center">
+      <h1>Menú</h1>
+      <p class="subtitle">Sistema de gestión</p>
+    </div>
+
+    <nav>
+      <a href="altas.html" target="dos" class="active">
+        <i class="ti ti-circle-plus"></i> Altas
+      </a>
+      <a href="bajas.html" target="dos">
+        <i class="ti ti-trash"></i> Bajas
+      </a>
+      <a href="cambios.html" target="dos">
+        <i class="ti ti-edit"></i> Cambios
+      </a>
+      <a href="consultas.html" target="dos">
+        <i class="ti ti-search"></i> Consultas
+      </a>
+      <div class="nav-divider"></div>
+      <a href="consultas_dos.html" target="dos">
+        <i class="ti ti-list"></i> Todos
+      </a>
+    </nav>
+  </div>
+</body>
+</html>

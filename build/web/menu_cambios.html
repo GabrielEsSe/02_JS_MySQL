@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actualizaciòn</title>
+  <link rel="stylesheet" href="css.css">
+  <script defer src="script_dos.js"></script>
+</head>
+<body onload="puntero()">
+  <div class="container">
+    <div class="form-content">
+ 
+      <img src="images.png" class="card-photo" alt="Encabezado">
+ 
+      <div class="card-body">
+        <div class="form-header">
+          <h2>Registro de alta</h2>
+          <p>Completa los campos para registrar un nuevo alumno</p>
+        </div>
+ 
+        <form action="cambios_menu.jsp" method="post" name="act" id="form">
+ 
+          <div class="field">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" name="nombre" id="nombre"
+              placeholder="Ej. Juan Pérez García" onkeypress="validar_caracteres()">
+          </div>
+ 
+          <div class="field">
+            <label for="menu">Especialidad</label>
+            <select id="menu" name="especialidad">
+              <option value="nada" disabled selected>Selecciona una especialidad</option>
+              <option value="Mecatronica">Mecatrónica</option>
+              <option value="Sistemas Digitales">Sistemas Digitales</option>
+              <option value="Programacion">Programación</option>
+            </select>
+          </div>
+ 
+          <div class="divider"></div>
+ 
+          <span class="group-label">Idiomas</span>
+          <div class="check-row">
+            <label class="check-item">
+              <input type="checkbox" id="idioma_uno" name="idioma" value="Ingles"> Inglés
+            </label>
+            <label class="check-item">
+              <input type="checkbox" id="idioma_dos" name="idioma" value="Frances"> Francés
+            </label>
+            <label class="check-item">
+              <input type="checkbox" id="idioma_tres" name="idioma" value="Aleman"> Alemán
+            </label>
+          </div>
+ 
+          <span class="group-label">Turno</span>
+          <div class="check-row">
+            <label class="check-item">
+              <input type="radio" id="matutino" name="turno" value="matutino"> Matutino
+            </label>
+            <label class="check-item">
+              <input type="radio" id="vespertino" name="turno" value="vespertino"> Vespertino
+            </label>
+          </div>
+ 
+          <div class="divider"></div>
+ 
+          <div class="field">
+            <label for="beca">Beca</label>
+            <input type="text" name="beca" id="beca"
+              placeholder="Ej. 1500.00" onkeypress="validar_punto(event)">
+          </div>
+ 
+          <button class="submit-btn" type="button" onclick="validar(event)">
+            Validar registro
+          </button>
+ 
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
